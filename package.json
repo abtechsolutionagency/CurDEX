@@ -4,10 +4,10 @@
   "description": "PubMarket",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
+    "start": "node initiate && node src/server.js",
     "server": "nodemon src/server.js",
     "client": "npm start --prefix client",
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "node initiate && concurrently \"npm run server\" \"npm run client\"",
     "render-postbuild": "NPM_CONFIG_PRODUCTION=false && npm install --prefix frontend && npm run build --prefix frontend"
   },
   "author": "Fullstack developer",
